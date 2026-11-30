@@ -62,11 +62,11 @@ export function Sidebar({ posts, tags }: SidebarProps) {
         <div className="flex items-center gap-4">
           <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full border-2 border-mint-200 bg-mint-50">
             <Image
-              src="/images/halaman/foto-profil.svg"
+              src="/images/profile/foto_profil_ismiya.jpeg"
               alt={`Foto profil ${siteMeta.author}`}
               fill
               sizes="64px"
-              className="object-cover"
+              className="object-cover object-top"
             />
           </div>
           <div className="min-w-0">

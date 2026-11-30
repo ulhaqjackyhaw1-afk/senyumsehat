@@ -8,14 +8,27 @@ export function MapEmbed({
       <div className="relative aspect-video w-full">
         <iframe
           title={title}
-          src="https://www.openstreetmap.org/export/embed.html?bbox=106.8166%2C-6.2200%2C106.8466%2C-6.1900&layer=mapnik"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=110.4225%2C-7.0609%2C110.4345%2C-7.0489&layer=mapnik&marker=-7.0549333%2C110.4285658"
           loading="lazy"
           className="h-full w-full border-0"
         />
       </div>
-      <p className="px-3 py-2 text-xs text-ink-600">
-        Lokasi kampus: Jurusan Kesehatan Gigi, Poltekkes Kemenkes Semarang.
-      </p>
+      <div className="px-3 py-2.5 text-xs text-ink-600 space-y-1">
+        <p className="font-semibold text-teal-900 dark:text-mint-50">
+          Poltekkes Kemenkes Semarang
+        </p>
+        <p>
+          Jl. Tirto Agung, Pedalangan, Kec. Banyumanik, Kota Semarang, Jawa Tengah 50268
+        </p>
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=-7.0549333,110.4285658"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-block font-bold text-coral-500 hover:underline"
+        >
+          Buka di Google Maps →
+        </a>
+      </div>
     </div>
   );
 }
