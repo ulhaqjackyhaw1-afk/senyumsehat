@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { GraduationCap, Heart, Mail, MapPin, Stethoscope } from "lucide-react";
+import { GraduationCap, Heart, Mail, MapPin, Sparkles, Stethoscope } from "lucide-react";
 import { siteMeta } from "@/lib/links";
 import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
@@ -10,7 +10,7 @@ import { MapEmbed } from "@/components/widgets/MapEmbed";
 export const metadata: Metadata = {
   title: "Tentang Saya & Blog",
   description:
-    "Profil penulis blog Senyum Sehat Nusantara, latar belakang pendidikan keperawatan/terapi gigi, visi edukasi, dan lokasi praktik.",
+    "Profil Ismiya Sari Dewi, Mahasiswa Jurusan Kesehatan Gigi Poltekkes Kemenkes Semarang, penulis blog Senyum Sehat Nusantara.",
 };
 
 const timeline = [
@@ -67,7 +67,7 @@ export default function TentangPage() {
               />
               <div className="relative h-full w-full overflow-hidden rounded-full border-4 border-white shadow-lg2">
                 <Image
-                  src="/images/halaman/foto-profil.svg"
+                  src="/images/profile/foto_profil_ismiya.jpeg"
                   alt={`Foto profil ${siteMeta.author}`}
                   fill
                   sizes="320px"
@@ -121,6 +121,35 @@ export default function TentangPage() {
               <Button href="/kesehatan-gigi" variant="secondary">
                 Panduan Kesehatan Gigi
               </Button>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* Fun Facts */}
+      <section className="section-band pt-0">
+        <div className="fluid-container max-w-4xl">
+          <Reveal>
+            <div className="rounded-card border border-[var(--line)] bg-[var(--white)] p-6 md:p-8 shadow-sm2">
+              <h2 className="h2-fluid text-teal-900 dark:text-mint-50 flex items-center gap-2.5">
+                <Sparkles className="h-6 w-6 text-coral-500" aria-hidden="true" />
+                Fun Facts tentang Ismiya
+              </h2>
+              <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
+                {siteMeta.funFacts.map((fact) => (
+                  <div
+                    key={fact.label}
+                    className="rounded-2xl border border-[var(--line)] bg-mint-50/60 dark:bg-teal-900/30 p-4"
+                  >
+                    <p className="font-display text-xs font-bold uppercase tracking-wider text-teal-700 dark:text-mint-200">
+                      {fact.label}
+                    </p>
+                    <p className="mt-1.5 text-sm text-ink-900 dark:text-mint-50 leading-relaxed">
+                      {fact.value}
+                    </p>
+                  </div>
+                ))}
+              </div>
             </div>
           </Reveal>
         </div>

@@ -8,11 +8,29 @@ export const siteMeta = {
   name: "Senyum Sehat Nusantara",
   tagline:
     "Catatan seorang tenaga kesehatan gigi tentang pelayanan, edukasi, dan senyum sehat untuk Indonesia.",
-  author: "[Nama Penulis]",
-  role: "Mahasiswa / Tenaga Kesehatan Gigi",
-  institution: "[Nama Puskesmas / RS / Kampus]",
+  author: "Ismiya Sari Dewi",
+  role: "Mahasiswa Jurusan Kesehatan Gigi",
+  institution: "Poltekkes Kemenkes Semarang",
   email: "email@example.com",
-  location: "Poli Gigi [Nama Tempat], Indonesia",
+  location: "Jurusan Kesehatan Gigi, Poltekkes Kemenkes Semarang",
+  funFacts: [
+    {
+      label: "Warna Favorit",
+      value: "Biru",
+    },
+    {
+      label: "Petualangan",
+      value: "Suka menjelajah alam, terutama berburu keindahan curug.",
+    },
+    {
+      label: "Elemen Favorit",
+      value: "Pecinta air & langit – dua elemen yang selalu bikin hati tenang.",
+    },
+    {
+      label: "Kegemaran",
+      value: "Punya kegemaran pada taro.",
+    },
+  ],
 };
 
 export const blogRollLinks: BlogRollLink[] = [

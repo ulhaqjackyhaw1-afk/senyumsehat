@@ -46,6 +46,15 @@ export function Navbar({ onOpenSearch }: NavbarProps) {
     localStorage.setItem("ssn-theme", next ? "dark" : "light");
   };
 
+  useEffect(() => {
+    const onScroll = () => {
+      setScrolled(window.scrollY > 40);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
   useMotionValueEvent(scrollY, "change", (latest) => {
     const prev = scrollY.getPrevious() ?? 0;
     setScrolled(latest > 40);
@@ -80,7 +89,7 @@ export function Navbar({ onOpenSearch }: NavbarProps) {
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           transparentMode
             ? "h-[76px] bg-transparent text-white"
-            : "h-[64px] bg-[var(--white)]/85 backdrop-blur-xl text-teal-900 dark:text-mint-50 shadow-sm2 border-b border-[var(--line)]"
+            : "h-[64px] bg-white/90 dark:bg-[#0e2d2b]/90 backdrop-blur-xl text-teal-900 dark:text-mint-50 shadow-sm2 border-b border-[var(--line)]"
         }`}
       >
         <div className="fluid-container flex h-full items-center justify-between gap-2 sm:gap-4">

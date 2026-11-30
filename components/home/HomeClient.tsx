@@ -287,11 +287,17 @@ export function HomeClient({ posts, tags }: HomeClientProps) {
         className="w-full overflow-hidden bg-mint-200 py-3.5 text-teal-900 border-b border-teal-700/10"
         aria-label="Topik utama blog"
       >
-        <div className={reduceMotion ? "flex flex-wrap justify-center gap-6 px-4" : "animate-marquee"}>
-          {[...marqueeItems, ...marqueeItems].map((item, idx) => (
+        <div
+          className={
+            reduceMotion
+              ? "flex items-center gap-2 overflow-x-auto px-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+              : "animate-marquee"
+          }
+        >
+          {(reduceMotion ? marqueeItems : [...marqueeItems, ...marqueeItems]).map((item, idx) => (
             <span
               key={idx}
-              className="mx-6 inline-flex items-center gap-3 font-display text-sm font-bold tracking-wide whitespace-nowrap"
+              className="mx-4 sm:mx-6 inline-flex shrink-0 items-center gap-3 font-display text-sm font-bold tracking-wide whitespace-nowrap"
             >
               <span>{item}</span>
               <span className="h-2 w-2 rounded-full bg-coral-500" aria-hidden="true" />

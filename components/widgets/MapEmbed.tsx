@@ -1,5 +1,5 @@
 export function MapEmbed({
-  title = "Peta Lokasi Poli Gigi [Nama Tempat]",
+  title = "Peta Lokasi Poltekkes Kemenkes Semarang",
 }: {
   title?: string;
 }) {
@@ -14,7 +14,7 @@ export function MapEmbed({
         />
       </div>
       <p className="px-3 py-2 text-xs text-ink-600">
-        Lokasi praktik: [Alamat Lengkap Tempat PKL / Puskesmas].
+        Lokasi kampus: Jurusan Kesehatan Gigi, Poltekkes Kemenkes Semarang.
       </p>
     </div>
   );
