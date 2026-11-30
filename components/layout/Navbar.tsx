@@ -83,14 +83,14 @@ export function Navbar({ onOpenSearch }: NavbarProps) {
             : "h-[64px] bg-[var(--white)]/85 backdrop-blur-xl text-teal-900 dark:text-mint-50 shadow-sm2 border-b border-[var(--line)]"
         }`}
       >
-        <div className="fluid-container flex h-full items-center justify-between gap-4">
+        <div className="fluid-container flex h-full items-center justify-between gap-2 sm:gap-4">
           <Link
             href="/"
-            className="flex items-center gap-2.5 shrink-0 rounded-xl focus-visible:outline-coral-500"
+            className="flex items-center gap-2 sm:gap-2.5 min-w-0 rounded-xl focus-visible:outline-coral-500"
             aria-label="Beranda Senyum Sehat Nusantara"
           >
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-teal-700 text-white shadow-sm2">
-              <svg viewBox="0 0 64 64" className="h-7 w-7" fill="none" aria-hidden="true">
+            <span className="flex h-9 w-9 sm:h-10 sm:w-10 shrink-0 items-center justify-center rounded-xl bg-teal-700 text-white shadow-sm2">
+              <svg viewBox="0 0 64 64" className="h-6 w-6 sm:h-7 sm:w-7" fill="none" aria-hidden="true">
                 <path
                   d="M32 15c-8.2 0-14 5-14 13 0 5.8 2.4 9.8 3.6 15.6 1.1 5.2 1.6 11.4 5.2 11.4 2.6 0 3.3-5.4 5.2-5.4s2.6 5.4 5.2 5.4c3.6 0 4.1-6.2 5.2-11.4C43.6 37.8 46 33.8 46 28c0-8-5.8-13-14-13Z"
                   fill="#FFFFFF"
@@ -103,7 +103,7 @@ export function Navbar({ onOpenSearch }: NavbarProps) {
                 />
               </svg>
             </span>
-            <span className="font-display text-base md:text-lg font-bold tracking-tight leading-tight">
+            <span className="font-display text-sm sm:text-base md:text-lg font-bold tracking-tight leading-tight truncate">
               Senyum Sehat{" "}
               <span className={transparentMode ? "text-coral-100" : "text-coral-500"}>
                 Nusantara
@@ -144,12 +144,12 @@ export function Navbar({ onOpenSearch }: NavbarProps) {
             })}
           </nav>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
             <button
               type="button"
               onClick={onOpenSearch}
               aria-label="Cari artikel (Ctrl+K)"
-              className={`inline-flex h-11 items-center gap-2 rounded-full px-3.5 text-sm font-semibold transition-colors ${
+              className={`inline-flex h-11 w-11 sm:w-auto items-center justify-center gap-2 rounded-full sm:px-3.5 text-sm font-semibold transition-colors ${
                 transparentMode
                   ? "bg-white/15 text-white hover:bg-white/25"
                   : "bg-mint-200/70 text-teal-900 hover:bg-mint-200 dark:bg-teal-900/60 dark:text-mint-50"
@@ -162,37 +162,40 @@ export function Navbar({ onOpenSearch }: NavbarProps) {
               </kbd>
             </button>
 
-            <TranslateWidget transparent={transparentMode} />
+            <div className="hidden md:flex items-center gap-2">
+              <TranslateWidget transparent={transparentMode} />
 
-            <button
-              type="button"
-              onClick={toggleTheme}
-              aria-label={dark ? "Aktifkan mode terang" : "Aktifkan mode gelap"}
-              className={`flex h-11 w-11 items-center justify-center rounded-full transition-colors ${
-                transparentMode
-                  ? "bg-white/15 text-white hover:bg-white/25"
-                  : "bg-mint-200/70 text-teal-900 hover:bg-mint-200 dark:bg-teal-900/60 dark:text-mint-50"
-              }`}
-            >
-              {dark ? (
-                <Sun className="h-4 w-4" aria-hidden="true" />
-              ) : (
-                <Moon className="h-4 w-4" aria-hidden="true" />
-              )}
-            </button>
+              <button
+                type="button"
+                onClick={toggleTheme}
+                aria-label={dark ? "Aktifkan mode terang" : "Aktifkan mode gelap"}
+                className={`flex h-11 w-11 items-center justify-center rounded-full transition-colors ${
+                  transparentMode
+                    ? "bg-white/15 text-white hover:bg-white/25"
+                    : "bg-mint-200/70 text-teal-900 hover:bg-mint-200 dark:bg-teal-900/60 dark:text-mint-50"
+                }`}
+              >
+                {dark ? (
+                  <Sun className="h-4 w-4" aria-hidden="true" />
+                ) : (
+                  <Moon className="h-4 w-4" aria-hidden="true" />
+                )}
+              </button>
+            </div>
 
             <button
               type="button"
               onClick={() => setMobileOpen(true)}
               aria-label="Buka menu navigasi"
               aria-expanded={mobileOpen}
-              className={`flex h-11 w-11 items-center justify-center rounded-full lg:hidden transition-colors ${
+              className={`inline-flex h-11 items-center justify-center gap-1.5 rounded-full px-3 text-xs font-bold lg:hidden transition-colors ${
                 transparentMode
-                  ? "bg-white/15 text-white hover:bg-white/25"
-                  : "bg-mint-200/70 text-teal-900 hover:bg-mint-200 dark:bg-teal-900/60 dark:text-mint-50"
+                  ? "bg-white/20 text-white hover:bg-white/30"
+                  : "bg-teal-700 text-white hover:bg-teal-900"
               }`}
             >
-              <Menu className="h-5 w-5" aria-hidden="true" />
+              <Menu className="h-4 w-4" aria-hidden="true" />
+              <span>Menu</span>
             </button>
           </div>
         </div>
@@ -260,8 +263,30 @@ export function Navbar({ onOpenSearch }: NavbarProps) {
                 </nav>
               </div>
 
-              <div className="rounded-2xl bg-mint-200/50 dark:bg-teal-900/40 p-4 text-xs text-ink-600">
-                Catatan seorang tenaga kesehatan gigi untuk Indonesia yang lebih sehat.
+              <div className="space-y-3">
+                <div className="flex items-center justify-between gap-2 rounded-2xl border border-[var(--line)] p-3">
+                  <span className="text-xs font-bold text-ink-600">
+                    Bahasa &amp; Tampilan
+                  </span>
+                  <div className="flex items-center gap-2">
+                    <TranslateWidget />
+                    <button
+                      type="button"
+                      onClick={toggleTheme}
+                      aria-label={dark ? "Aktifkan mode terang" : "Aktifkan mode gelap"}
+                      className="flex h-11 w-11 items-center justify-center rounded-full bg-mint-200/70 text-teal-900 dark:bg-teal-900/60 dark:text-mint-50"
+                    >
+                      {dark ? (
+                        <Sun className="h-4 w-4" aria-hidden="true" />
+                      ) : (
+                        <Moon className="h-4 w-4" aria-hidden="true" />
+                      )}
+                    </button>
+                  </div>
+                </div>
+                <div className="rounded-2xl bg-mint-200/50 dark:bg-teal-900/40 p-4 text-xs text-ink-600">
+                  Catatan seorang tenaga kesehatan gigi untuk Indonesia yang lebih sehat.
+                </div>
               </div>
             </motion.aside>
           </>

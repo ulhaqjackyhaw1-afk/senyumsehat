@@ -123,7 +123,7 @@ export function HomeClient({ posts, tags }: HomeClientProps) {
   return (
     <>
       {/* FULL-BLEED HERO */}
-      <section className="relative min-h-[88vh] w-full flex items-center pt-24 pb-20 overflow-hidden bg-teal-900 text-white">
+      <section className="relative min-h-[76svh] md:min-h-[88vh] w-full flex items-center pt-24 pb-20 overflow-hidden bg-teal-900 text-white">
         <motion.div
           initial={reduceMotion ? undefined : { scale: 1.08 }}
           animate={reduceMotion ? undefined : { scale: 1 }}

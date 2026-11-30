@@ -29,7 +29,7 @@ export function Footer() {
   const offset = circumference - (scrollPct / 100) * circumference;
 
   return (
-    <footer className="relative mt-12 bg-teal-900 text-white pt-16 pb-10 overflow-hidden">
+    <footer className="relative mt-12 bg-teal-900 text-white pt-16 pb-24 lg:pb-10 overflow-hidden">
       <div
         className="absolute top-0 left-0 right-0 -translate-y-[1px] text-[var(--mint-50)] pointer-events-none"
         aria-hidden="true"
