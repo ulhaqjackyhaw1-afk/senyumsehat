@@ -1,0 +1,9 @@
+{
+  "/api/visit/route": "app/api/visit/route.js",
+  "/page": "app/page.js",
+  "/tentang/page": "app/tentang/page.js",
+  "/hobi/page": "app/hobi/page.js",
+  "/kesehatan-gigi/page": "app/kesehatan-gigi/page.js",
+  "/kontak/page": "app/kontak/page.js",
+  "/blog/[slug]/page": "app/blog/[slug]/page.js"
+}

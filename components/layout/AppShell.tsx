@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import type { PostMeta } from "@/lib/posts";
+import type { PostMeta } from "@/lib/post-utils";
 import { Navbar } from "./Navbar";
 import { Footer } from "./Footer";
 import { InitialLoader } from "./InitialLoader";

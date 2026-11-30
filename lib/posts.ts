@@ -1,26 +1,12 @@
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
+import type { PostItem, PostMeta } from "./post-utils";
+
+export { formatIndonesianDate } from "./post-utils";
+export type { PostItem, PostMeta } from "./post-utils";
 
 const postsDir = path.join(process.cwd(), "content", "posts");
-
-export interface PostMeta {
-  title: string;
-  slug: string;
-  date: string;
-  label: string[];
-  tags: string[];
-  cover: string;
-  coverAlt: string;
-  excerpt: string;
-  author: string;
-  readingTime: string;
-  featured?: boolean;
-}
-
-export interface PostItem extends PostMeta {
-  content: string;
-}
 
 function estimateReadingTime(text: string): string {
   const words = text.trim().split(/\s+/).length;
@@ -98,14 +84,4 @@ export function getAllTags(): { name: string; count: number }[] {
   return Array.from(map.entries())
     .map(([name, count]) => ({ name, count }))
     .sort((a, b) => b.count - a.count);
-}
-
-export function formatIndonesianDate(dateStr: string): string {
-  const d = new Date(dateStr);
-  if (Number.isNaN(d.getTime())) return dateStr;
-  return new Intl.DateTimeFormat("id-ID", {
-    day: "numeric",
-    month: "long",
-    year: "numeric",
-  }).format(d);
 }

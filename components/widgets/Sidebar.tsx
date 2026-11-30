@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion, useReducedMotion } from "motion/react";
-import type { PostMeta } from "@/lib/posts";
+import type { PostMeta } from "@/lib/post-utils";
 import { siteMeta } from "@/lib/links";
 import { ease } from "@/lib/motion";
 import { ClockWidget } from "./ClockWidget";

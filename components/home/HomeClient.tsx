@@ -21,7 +21,7 @@ import {
   ShieldCheck,
   Stethoscope,
 } from "lucide-react";
-import type { PostMeta } from "@/lib/posts";
+import type { PostMeta } from "@/lib/post-utils";
 import { ease, spring, stagger } from "@/lib/motion";
 import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";

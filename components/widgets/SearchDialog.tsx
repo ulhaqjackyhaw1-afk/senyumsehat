@@ -5,7 +5,7 @@ import Link from "next/link";
 import Fuse from "fuse.js";
 import { AnimatePresence, motion } from "motion/react";
 import { Search, X } from "lucide-react";
-import type { PostMeta } from "@/lib/posts";
+import type { PostMeta } from "@/lib/post-utils";
 import { ease } from "@/lib/motion";
 
 interface SearchDialogProps {

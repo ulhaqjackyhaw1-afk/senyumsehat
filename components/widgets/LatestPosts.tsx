@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import type { PostMeta } from "@/lib/posts";
-import { formatIndonesianDate } from "@/lib/posts";
+import type { PostMeta } from "@/lib/post-utils";
+import { formatIndonesianDate } from "@/lib/post-utils";
 
 export function LatestPosts({ posts }: { posts: PostMeta[] }) {
   return (
