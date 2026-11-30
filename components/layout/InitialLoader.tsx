@@ -45,8 +45,9 @@ export function InitialLoader() {
               strokeWidth="6"
               strokeLinecap="round"
               strokeLinejoin="round"
-              initial={{ pathLength: 0 }}
-              animate={{ pathLength: 1 }}
+              strokeDasharray="420"
+              initial={{ strokeDashoffset: 420 }}
+              animate={{ strokeDashoffset: 0 }}
               transition={{ duration: 0.9, ease }}
             />
             <motion.path
@@ -54,8 +55,9 @@ export function InitialLoader() {
               stroke="#F97362"
               strokeWidth="6"
               strokeLinecap="round"
-              initial={{ pathLength: 0 }}
-              animate={{ pathLength: 1 }}
+              strokeDasharray="60"
+              initial={{ strokeDashoffset: 60 }}
+              animate={{ strokeDashoffset: 0 }}
               transition={{ duration: 0.5, delay: 0.45, ease }}
             />
           </svg>
