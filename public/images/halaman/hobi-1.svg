@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 933" width="1400" height="933" fill="none">
+  <rect width="1400" height="933" rx="28" fill="#CCFBF1"/>
+  <rect x="260" y="180" width="880" height="573" rx="32" fill="#FFFFFF" stroke="#0F766E" stroke-width="6"/>
+  <circle cx="700" cy="466" r="145" fill="#0F766E"/>
+  <circle cx="700" cy="466" r="95" fill="#F0FDFA"/>
+  <circle cx="700" cy="466" r="45" fill="#F97362"/>
+  <rect x="880" y="240" width="160" height="52" rx="26" fill="#FFE4DE"/>
+  <text x="700" y="700" text-anchor="middle" font-family="Poppins, system-ui, sans-serif" font-weight="700" font-size="30" fill="#0B3B38">Fotografi &amp; Dokumentasi Edukasi</text>
+</svg>

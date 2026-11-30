@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none">
+  <rect width="1600" height="900" fill="#DBEAFE" fill-opacity="0.5"/>
+  <rect x="440" y="150" width="720" height="600" rx="40" fill="#0B3B38"/>
+  <rect x="475" y="185" width="650" height="530" rx="26" fill="#FFFFFF"/>
+  <rect x="525" y="235" width="260" height="28" rx="14" fill="#CCFBF1"/>
+  <rect x="525" y="285" width="180" height="18" rx="9" fill="#E5E7EB"/>
+  <rect x="525" y="340" width="550" height="140" rx="20" fill="#F0FDFA" stroke="#14B8A6" stroke-width="3"/>
+  <!-- Shield lock -->
+  <path d="M800 520l65 26v48c0 42-28 76-65 92-37-16-65-50-65-92v-48l65-26Z" fill="#0F766E"/>
+  <path d="M776 592l16 16 32-32" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

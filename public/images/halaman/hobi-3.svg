@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 933" width="1400" height="933" fill="none">
+  <rect width="1400" height="933" rx="28" fill="#F0FDFA"/>
+  <circle cx="700" cy="430" r="240" fill="#CCFBF1"/>
+  <path d="M460 580c90-90 190-140 240-140s150 50 240 140" stroke="#0F766E" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="700" cy="330" r="56" fill="#F97362"/>
+  <text x="700" y="740" text-anchor="middle" font-family="Poppins, system-ui, sans-serif" font-weight="700" font-size="30" fill="#0B3B38">Olahraga &amp; Gaya Hidup Aktif</text>
+</svg>

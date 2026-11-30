@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 120" width="1920" height="120" preserveAspectRatio="none" fill="none">
+  <path
+    d="M0 48C240 112 480 112 720 64C960 16 1200 16 1440 64C1680 112 1800 96 1920 64V120H0V48Z"
+    fill="currentColor"
+  />
+</svg>

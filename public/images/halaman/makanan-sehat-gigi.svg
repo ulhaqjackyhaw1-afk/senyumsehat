@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none">
+  <rect width="800" height="900" fill="#CCFBF1"/>
+  <rect x="800" width="800" height="900" fill="#FFE4DE"/>
+  <!-- Left: Healthy foods -->
+  <circle cx="400" cy="420" r="160" fill="#FFFFFF"/>
+  <circle cx="350" cy="390" r="55" fill="#14B8A6"/>
+  <circle cx="450" cy="430" r="50" fill="#0F766E"/>
+  <text x="400" y="680" text-anchor="middle" font-family="Poppins, system-ui, sans-serif" font-weight="700" font-size="36" fill="#0B3B38">Sahabat Gigi</text>
+  <!-- Right: Sugary foods -->
+  <circle cx="1200" cy="420" r="160" fill="#FFFFFF"/>
+  <rect x="1150" y="340" width="100" height="140" rx="20" fill="#F97362"/>
+  <text x="1200" y="680" text-anchor="middle" font-family="Poppins, system-ui, sans-serif" font-weight="700" font-size="36" fill="#9F1239">Batasi Gula</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none">
+  <rect width="1600" height="900" fill="#FFE4DE" fill-opacity="0.45"/>
+  <circle cx="800" cy="450" r="340" fill="#FFFFFF"/>
+  <!-- Mother & child care motif + dental shield -->
+  <path d="M800 200c-95 0-165 55-165 145 0 60 26 105 40 168 12 56 18 128 56 128 28 0 36-58 69-58s41 58 69 58c38 0 44-72 56-128 14-63 40-108 40-168 0-90-70-145-165-145Z" fill="#CCFBF1" stroke="#0F766E" stroke-width="8"/>
+  <path d="M800 325c-24-30-72-24-72 16 0 44 72 86 72 86s72-42 72-86c0-40-48-46-72-16Z" fill="#F97362"/>
+  <text x="800" y="720" text-anchor="middle" font-family="Poppins, system-ui, sans-serif" font-weight="700" font-size="34" fill="#0B3B38">Kesehatan Gigi Ibu Hamil &amp; 1.000 HPK</text>
+</svg>

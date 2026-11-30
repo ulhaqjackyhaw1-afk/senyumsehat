@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350" fill="none">
+  <rect width="1080" height="1350" rx="36" fill="#F0FDFA"/>
+  <rect x="60" y="60" width="960" height="1230" rx="28" fill="#FFFFFF" stroke="#0F766E" stroke-width="4"/>
+  <rect x="60" y="60" width="960" height="180" rx="28" fill="#0F766E"/>
+  <text x="540" y="145" text-anchor="middle" font-family="Poppins, system-ui, sans-serif" font-weight="700" font-size="44" fill="#FFFFFF">Cara Menyikat Gigi 2 Menit</text>
+  <text x="540" y="198" text-anchor="middle" font-family="Nunito, system-ui, sans-serif" font-weight="600" font-size="24" fill="#CCFBF1">2 kali sehari: pagi setelah sarapan &amp; malam sebelum tidur</text>
+
+  <g font-family="Poppins, system-ui, sans-serif">
+    <rect x="120" y="300" width="840" height="180" rx="22" fill="#CCFBF1" fill-opacity="0.5"/>
+    <circle cx="195" cy="390" r="40" fill="#0F766E"/>
+    <text x="195" y="403" text-anchor="middle" font-weight="700" font-size="32" fill="#FFFFFF">1</text>
+    <text x="265" y="375" font-weight="700" font-size="28" fill="#0B3B38">Permukaan Luar (Sudut 45 Derajat)</text>
+    <text x="265" y="420" font-family="Nunito, system-ui, sans-serif" font-size="22" fill="#4B5563">Gerakan memutar lembut dari arah gusi ke gigi.</text>
+
+    <rect x="120" y="510" width="840" height="180" rx="22" fill="#FFE4DE" fill-opacity="0.55"/>
+    <circle cx="195" cy="600" r="40" fill="#F97362"/>
+    <text x="195" y="613" text-anchor="middle" font-weight="700" font-size="32" fill="#FFFFFF">2</text>
+    <text x="265" y="585" font-weight="700" font-size="28" fill="#0B3B38">Permukaan Dalam Gigi</text>
+    <text x="265" y="630" font-family="Nunito, system-ui, sans-serif" font-size="22" fill="#4B5563">Sikat arah vertikal untuk gigi depan bagian dalam.</text>
+
+    <rect x="120" y="720" width="840" height="180" rx="22" fill="#CCFBF1" fill-opacity="0.5"/>
+    <circle cx="195" cy="810" r="40" fill="#0F766E"/>
+    <text x="195" y="823" text-anchor="middle" font-weight="700" font-size="32" fill="#FFFFFF">3</text>
+    <text x="265" y="795" font-weight="700" font-size="28" fill="#0B3B38">Permukaan Kunyah Gigi Geraham</text>
+    <text x="265" y="840" font-family="Nunito, system-ui, sans-serif" font-size="22" fill="#4B5563">Gerakan maju-mundur pendek pada seluruh permukaan kunyah.</text>
+
+    <rect x="120" y="930" width="840" height="180" rx="22" fill="#FFE4DE" fill-opacity="0.55"/>
+    <circle cx="195" cy="1020" r="40" fill="#F97362"/>
+    <text x="195" y="1033" text-anchor="middle" font-weight="700" font-size="32" fill="#FFFFFF">4</text>
+    <text x="265" y="1005" font-weight="700" font-size="28" fill="#0B3B38">Sikat Lidah &amp; Ludahkan Busa</text>
+    <text x="265" y="1050" font-family="Nunito, system-ui, sans-serif" font-size="22" fill="#4B5563">Bersihkan lidah perlahan; cukup ludahkan sisa busa tanpa berkumur berlebihan.</text>
+  </g>
+
+  <text x="540" y="1215" text-anchor="middle" font-family="Poppins, system-ui, sans-serif" font-weight="600" font-size="22" fill="#0F766E">Gunakan pasta gigi berfluoride seukuran biji kacang polong untuk anak</text>
+</svg>

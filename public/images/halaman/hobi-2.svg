@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 933" width="1400" height="933" fill="none">
+  <rect width="1400" height="933" rx="28" fill="#FFE4DE"/>
+  <rect x="260" y="180" width="880" height="573" rx="32" fill="#FFFFFF" stroke="#F97362" stroke-width="6"/>
+  <rect x="340" y="250" width="320" height="430" rx="18" fill="#F0FDFA" stroke="#0F766E" stroke-width="4"/>
+  <rect x="720" y="250" width="340" height="190" rx="18" fill="#CCFBF1"/>
+  <rect x="720" y="480" width="340" height="200" rx="18" fill="#0F766E"/>
+  <text x="890" y="590" text-anchor="middle" font-family="Poppins, system-ui, sans-serif" font-weight="700" font-size="28" fill="#FFFFFF">Desain Poster</text>
+</svg>

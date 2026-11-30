@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none">
+  <rect width="1600" height="900" fill="#F0FDFA"/>
+  <rect x="380" y="170" width="840" height="560" rx="36" fill="#FFFFFF" stroke="#0F766E" stroke-width="6"/>
+  <!-- Autoclave / sterilization chamber -->
+  <circle cx="800" cy="450" r="190" fill="#CCFBF1" stroke="#0F766E" stroke-width="10"/>
+  <circle cx="800" cy="450" r="130" fill="#FFFFFF" stroke="#14B8A6" stroke-width="5" stroke-dasharray="12 10"/>
+  <path d="M745 450l35 35 75-75" stroke="#F97362" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="800" y="690" text-anchor="middle" font-family="Poppins, system-ui, sans-serif" font-weight="700" font-size="30" fill="#0B3B38">Sterilisasi &amp; Kewaspadaan Standar</text>
+</svg>

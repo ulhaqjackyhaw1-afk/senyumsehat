@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" width="1000" height="800" fill="none">
+  <rect width="1000" height="800" rx="32" fill="#F0FDFA"/>
+  <!-- Gusi (Gingiva) -->
+  <path id="part-gusi" d="M210 385c40-26 95-32 145-18 35 10 68 20 145 20s110-10 145-20c50-14 105-8 145 18v260H210V385Z" fill="#FDA4AF" stroke="#E11D48" stroke-width="4"/>
+  <!-- Tulang Alveolar -->
+  <path d="M235 450h530v195H235V450Z" fill="#FFE4DE" fill-opacity="0.55"/>
+  <!-- Sementum -->
+  <path id="part-sementum" d="M362 365c8 85 18 190 46 250 14 28 32 30 44 0 14-35 28-88 48-88s34 53 48 88c12 30 30 28 44 0 28-60 38-165 46-250H362Z" fill="#FDE68A" stroke="#D97706" stroke-width="4"/>
+  <!-- Email (Enamel) -->
+  <path id="part-email" d="M500 110c-95 0-165 55-165 145 0 46 14 82 27 118h276c13-36 27-72 27-118 0-90-70-145-165-145Z" fill="#FFFFFF" stroke="#0F766E" stroke-width="6"/>
+  <!-- Dentin -->
+  <path id="part-dentin" d="M500 155c-70 0-124 42-124 108 0 44 16 84 28 135 16 70 25 142 42 182 8 18 16 14 22-4 12-38 22-82 32-82s20 44 32 82c6 18 14 22 22 4 17-40 26-112 42-182 12-51 28-91 28-135 0-66-54-108-124-108Z" fill="#FEF3C7" stroke="#F59E0B" stroke-width="4"/>
+  <!-- Pulpa -->
+  <path id="part-pulpa" d="M500 220c-36 0-62 24-62 60 0 34 10 62 18 106 8 44 12 108 20 144 4 16 8 12 10-4 6-40 10-76 14-76s8 36 14 76c2 16 6 20 10 4 8-36 12-100 20-144 8-44 18-72 18-106 0-36-26-60-62-60Z" fill="#F97362" stroke="#BE123C" stroke-width="4"/>
+  <!-- Pembuluh darah & saraf di pulpa -->
+  <path d="M484 535c-4-70-12-160-8-220M516 535c4-70 12-160 8-220" stroke="#9F1239" stroke-width="3" stroke-linecap="round"/>
+  <!-- Label Garis -->
+  <g font-family="Poppins, system-ui, sans-serif" font-weight="600" font-size="22" fill="#0B3B38">
+    <line x1="635" y1="165" x2="770" y2="165" stroke="#0F766E" stroke-width="3" stroke-dasharray="6 6"/>
+    <text x="782" y="172">Email</text>
+
+    <line x1="600" y1="250" x2="770" y2="250" stroke="#D97706" stroke-width="3" stroke-dasharray="6 6"/>
+    <text x="782" y="257">Dentin</text>
+
+    <line x1="535" y1="305" x2="770" y2="335" stroke="#BE123C" stroke-width="3" stroke-dasharray="6 6"/>
+    <text x="782" y="342">Pulpa</text>
+
+    <line x1="720" y1="420" x2="770" y2="420" stroke="#E11D48" stroke-width="3" stroke-dasharray="6 6"/>
+    <text x="782" y="427">Gusi</text>
+
+    <line x1="612" y1="520" x2="770" y2="520" stroke="#D97706" stroke-width="3" stroke-dasharray="6 6"/>
+    <text x="782" y="527">Akar &amp; Sementum</text>
+  </g>
+</svg>

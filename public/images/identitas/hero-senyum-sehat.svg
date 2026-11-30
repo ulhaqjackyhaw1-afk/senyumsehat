@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B3B38"/>
+      <stop offset="55%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#heroBg)"/>
+  <circle cx="1220" cy="430" r="320" fill="#CCFBF1" fill-opacity="0.14"/>
+  <circle cx="1220" cy="430" r="220" fill="#CCFBF1" fill-opacity="0.22"/>
+  <!-- Smiling stylized dental mascot & care scene on the right -->
+  <g transform="translate(1030, 210)">
+    <path d="M190 40c-68 0-118 40-118 106 0 48 20 82 30 130 9 44 14 102 42 102 22 0 28-46 46-46s24 46 46 46c28 0 33-58 42-102 10-48 30-82 30-130 0-66-50-106-118-106Z" fill="#FFFFFF" stroke="#CCFBF1" stroke-width="10"/>
+    <circle cx="148" cy="145" r="10" fill="#0B3B38"/>
+    <circle cx="232" cy="145" r="10" fill="#0B3B38"/>
+    <path d="M150 185c14 18 66 18 80 0" stroke="#F97362" stroke-width="10" stroke-linecap="round"/>
+    <!-- Sparkles -->
+    <path d="M335 75l10 26 26 10-26 10-10 26-10-26-26-10 26-10 10-26Z" fill="#F97362"/>
+    <path d="M45 255l7 18 18 7-18 7-7 18-7-18-18-7 18-7 7-18Z" fill="#CCFBF1"/>
+  </g>
+</svg>
